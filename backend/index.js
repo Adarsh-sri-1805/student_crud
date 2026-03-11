@@ -13,7 +13,10 @@ const app = express();
 // Line 5
 app.use(express.json());
 
-
+// Home Route
+app.get("/", (req, res) => {
+    res.send("Student CRUD API is running");
+});
 // ---------- MongoDB Connection ----------
 
 // Line 10
